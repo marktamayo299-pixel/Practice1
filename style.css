@@ -1,0 +1,115 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* LIGHT MODE */
+body {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+/* DARK MODE */
+body.dark {
+    background-color: #121212;
+    color: #eee;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #3498db;
+    padding: 15px 30px;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body.dark .navbar {
+    background: #1e1e1e;
+}
+
+#toggle {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+/* GRID LAYOUT (3 CARDS) */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    padding: 40px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* CARD HOVER ANIMATION */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+body.dark .card {
+    background: #1f1f1f;
+}
+
+/* LIST */
+ul {
+    list-style: none;
+}
+
+/* LOGIN FORM */
+.login-section {
+    display: grid;
+    place-items: center;
+    padding: 40px;
+}
+
+.login-form {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+
+    display: grid;
+    gap: 10px;
+}
+
+body.dark .login-form {
+    background: #1f1f1f;
+}
+
+input {
+    padding: 8px;
+}
+
+.login-form button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
